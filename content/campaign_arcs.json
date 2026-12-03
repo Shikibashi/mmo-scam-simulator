@@ -1,0 +1,326 @@
+[
+  {
+    "id": "the_printed_date",
+    "act": 1,
+    "scenario": "main",
+    "delay": 2,
+    "opening": {
+      "title": "The date is in the binding",
+      "source": "Suri Fenwick • Insert proof",
+      "body": "A batch of studio support cards is about to go to print. Next winter appears on every card. Production signed the proof for spelling. The printer needs to know what the date means.",
+      "options": [
+        {"id": "public_proof", "label": "Publish a proof with explicit milestones", "description": "Make the production checkpoints public before the cards go to press. Readers get dates they can check.", "cost": 900, "effects": {"credibility": 7, "hype": -4, "exposure": -3}, "after": "The proof went up with the technical milestones in the same size as the studio logo. Two people asked if the logo could be smaller."},
+        {"id": "stop_run", "label": "Stop the print run", "description": "Keep the money reserved for production and explain the delay to supporters waiting for their cards.", "cost": 0, "effects": {"hype": -6, "community": -4, "morale": 3}, "after": "The printer kept the approved file under the title Final While We Wait."},
+        {"id": "no_dates", "label": "Send a calendar-free edition", "description": "Give supporters a collectible and put the schedule in the separate ongoing correspondence.", "cost": 650, "effects": {"hype": 5, "credibility": -2, "community": 3}, "after": "The space where the date belonged is now labeled Notes. Backers have started writing dates in it."}
+      ]
+    },
+    "followup": {
+      "title": "A receipt with room in the margins",
+      "source": "Receipt Keepers • Annotated timeline",
+      "body": "The Receipt Keepers have assembled both print proofs beside your last update. Some of the dates belong to a printer, some to the studio, and some to an argument in the thread. They want one answer they can cite next month.",
+      "options": [
+        {"id": "narrow_reply", "label": "Confirm which date belongs to the printer", "description": "Answer the part the studio can verify for free. The delivery question stays open.", "cost": 0, "effects": {"credibility": 2, "community": -3, "exposure": 1}, "after": "The thread marked the printing date resolved. Its other rows are still visible."},
+        {"id": "host_review", "label": "Hold a supporter review meeting", "description": "Let staff and backers compare the records together. Prepare to explain conflicting notes in public.", "cost": 750, "effects": {"community": 6, "credibility": 4, "morale": -4}, "after": "The meeting minutes list two unanimous votes and seventy individual interpretations of the same answer."},
+        {"id": "replace_cards", "label": "Send a corrected insert", "description": "Pay for a second mailing. It reaches the buyers who received the old wording.", "cost": 1250, "effects": {"community": 8, "hype": -5, "exposure": -4}, "after": "The envelope contained two pages. The one marked Correction was placed on top."},
+        {"id": "crosscheck", "label": "Open the original milestone proof", "description": "Compare current evidence to the checkpoints you published before printing.", "cost": 350, "effects": {"credibility": 9, "exposure": -7, "hype": -4}, "after": "Readers linked directly to the checkpoint that had slipped. The studio could finally answer the same question everyone was asking.", "requires": "public_proof"}
+      ]
+    }
+  },
+  {
+    "id": "an_evening_in_common",
+    "act": 1,
+    "scenario": "main",
+    "delay": 1,
+    "opening": {
+      "title": "One chair per pledge",
+      "source": "Iona Vesper • Event signup",
+      "body": "The Founding Circle planned a supporter evening for sixty people. There are three hundred names and one room. Several attendees would rather meet their guild than hear from management. Management is already on the agenda.",
+      "options": [
+        {"id": "reserve_table", "label": "Give guilds their own moderated hour", "description": "Protect part of the evening for play and give moderators a written agreement about who runs it.", "cost": 1100, "effects": {"community": 9, "hype": -3, "morale": -2}, "after": "The first hour was renamed Community Time. The founder appeared in the printed version as a guest."},
+        {"id": "cancel_room", "label": "Cancel the event and keep the signup list", "description": "Save money and ask supporters to opt in again when the studio can manage a larger room.", "cost": 0, "effects": {"hype": -7, "community": -5, "morale": 4}, "after": "The mailing system sent a notification headed Great News About Your Reservation."},
+        {"id": "make_broadcast", "label": "Turn the evening into a broadcast", "description": "Give everyone a seat by moving the event into a format that can no longer accommodate most of the original reasons to attend.", "cost": 700, "effects": {"hype": 10, "credibility": -4, "community": 2}, "after": "The chat asked whether this counted as meeting the other players. The moderator was able to pin one answer."}
+      ]
+    },
+    "followup": {
+      "title": "The room was the feature",
+      "source": "Workshop Regulars • Community minutes",
+      "body": "The guild moderators have sent a proposal for another evening. It has a quiet room, a published deadline, and one request for the studio. Let them know whether they are running an event or supplying an audience.",
+      "options": [
+        {"id": "lend_calendar", "label": "Share the calendar and let guilds organize", "description": "Leave the room with them. The studio gives up space on the program and avoids an operating bill.", "cost": 0, "effects": {"community": 3, "hype": -4, "morale": 3}, "after": "The attendance sheet included a blank space for the founder. Nobody filled it in."},
+        {"id": "pay_hosts", "label": "Pay moderators for a recurring event", "description": "Give the people doing the work a budget and a public point of contact.", "cost": 1450, "effects": {"community": 10, "credibility": 4, "hype": -2}, "after": "The hosts sent the studio a one-page event plan. Management asked if there was a deck."},
+        {"id": "headline_slot", "label": "Keep a studio presentation on the program", "description": "Preserve some attention for the next production milestone at the expense of the guilds that asked for quieter rooms.", "cost": 450, "effects": {"hype": 8, "community": -5, "credibility": -2}, "after": "The organizers called the studio presentation a guest slot. The studio called it a partnership."},
+        {"id": "honor_table", "label": "Renew the signed guild-hosting agreement", "description": "The reserved hour showed which groups could run their own rooms. Use that list to share the work.", "cost": 550, "effects": {"community": 8, "credibility": 5, "morale": 4}, "after": "The new schedule gives every group the same length of room booking, including the founder.", "requires": "reserve_table"}
+      ]
+    }
+  },
+  {
+    "id": "the_patron_letter",
+    "act": 1,
+    "scenario": "main",
+    "delay": 3,
+    "opening": {
+      "title": "The letter beneath the cheque",
+      "source": "Finance • Correspondence",
+      "body": "A patron offers to cover recording expenses for a new developer diary. Their letter asks for a say over which team appears in it. Suri notes that the first letter used the word recommendation and the second uses condition.",
+      "options": [
+        {"id": "editorial_terms", "label": "Publish editorial terms before accepting help", "description": "Pay for a written agreement that leaves staff responsible for the diary and makes the patron relationship visible.", "cost": 800, "effects": {"credibility": 7, "hype": -3, "exposure": -4}, "after": "The sponsor sheet contains a line marked No Final Approval. Finance, production and the patron have each underlined it."},
+        {"id": "decline_patron", "label": "Decline the offer and record in-house", "description": "Use ordinary production channels. The diary will have shorter recording time and a quieter release.", "cost": 0, "effects": {"hype": -5, "morale": 5, "credibility": 2}, "after": "The in-house recorder picked up the refrigerator. Engineering offered to credit it."},
+        {"id": "fund_supplies", "label": "Accept help limited to equipment", "description": "Give the diary team better tools. The patron receives a visible credit that supporters may read as a role in decisions.", "cost": 400, "effects": {"hype": 8, "credibility": -3, "exposure": 4}, "after": "The patron approved their title in the credits. Staff sent the same page back with no other titles highlighted."}
+      ]
+    },
+    "followup": {
+      "title": "The sponsor has a note",
+      "source": "Good First Impressions • Production correspondence",
+      "body": "A producer from Good First Impressions received two timecodes from the patron and one from production. The patron has asked who chooses the final cut. A copy of that email has already reached the staff appearing in it.",
+      "options": [
+        {"id": "back_staff", "label": "Let the team speak for the cut", "description": "Settle the editorial question inside production. The episode may lose the audience the patron expected to bring.", "cost": 0, "effects": {"morale": 6, "hype": -6, "credibility": 1}, "after": "The team put a single contact address in the credits. It belongs to the person who made the episode."},
+        {"id": "separate_credit", "label": "Add a separate funding disclosure", "description": "Publish the arrangement where viewers can check it without interrupting the technical explanation.", "cost": 500, "effects": {"credibility": 7, "exposure": -5, "hype": -3}, "after": "The disclosure has three words. Someone asked whether there would be a full episode about them."},
+        {"id": "independent_edit", "label": "Fund an independent final edit", "description": "Take the review away from the studio and the patron. Staff have to brief a new editor close to handoff.", "cost": 1450, "effects": {"credibility": 9, "morale": -5, "community": 3}, "after": "The editor kept a sentence about a defect that everyone else had moved to the end."},
+        {"id": "invoke_terms", "label": "Cite the published editorial agreement", "description": "Keep the footage as planned and give the producer a specific clause to quote.", "cost": 250, "effects": {"credibility": 8, "exposure": -6, "morale": 4}, "after": "Good First Impressions printed the No Final Approval line as an answer. The patron asked to be credited in the article.", "requires": "editorial_terms"}
+      ]
+    }
+  },
+  {
+    "id": "the_old_road",
+    "act": 2,
+    "scenario": "main",
+    "delay": 2,
+    "opening": {
+      "title": "The door on the old road",
+      "source": "Della Wren • Regression docket",
+      "body": "Quality assurance can reproduce a duplicate inventory under a narrow sequence of invitations and reconnects. Fixing the underlying systems would take people off the next milestone. The bug report is the first place anyone has defined who owns a lock.",
+      "options": [
+        {"id": "save_repro", "label": "Reproduce the fault and record a baseline", "description": "Reserve six work points. Keep a case QA can use to verify a lasting fix, and accept a slower feature month.", "cost": 850, "effects": {"debt": -5, "morale": 4, "hype": -4}, "after": "Della attached a baseline with the exact version number. The roadmap was the only record in the folder without one.", "work": 6},
+        {"id": "limit_case", "label": "Temporarily limit invitations", "description": "Contain the reported behavior with a narrow rule while the teams keep their current assignment.", "cost": 0, "effects": {"community": -5, "debt": 5, "credibility": 2}, "after": "A supporter asked whether a door had to work to be featured in the campaign."},
+        {"id": "pull_engineers", "label": "Pull engineers onto a broader fix", "description": "Work on the underlying inventory problem now, using capacity already promised elsewhere.", "cost": 1450, "effects": {"debt": -9, "morale": -6, "hype": -5}, "after": "The fix addressed several older reports. Nobody was sure which announcement owned those."}
+      ]
+    },
+    "followup": {
+      "title": "The lock has witnesses",
+      "source": "Della Wren • Retest handoff",
+      "body": "Workshop Regulars are citing the invitation bug whenever the studio mentions shared houses. QA wants a demonstration that can fail under observation. The most recent presentation rehearsal has no audience specified.",
+      "options": [
+        {"id": "ack_limits", "label": "Keep the restriction and explain it", "description": "Use a plain notice and protect the remaining sprint. Some supporters still lose the use they were expecting.", "cost": 0, "effects": {"community": -5, "credibility": 3, "morale": 2}, "after": "The notice includes a small word previously absent from the feature description. It says temporarily."},
+        {"id": "fresh_lab", "label": "Book a new supervised QA session", "description": "Pay for a visible retest. The session must establish its own baseline before reporting progress.", "cost": 1200, "effects": {"credibility": 6, "debt": -4, "morale": -3}, "after": "The first ten minutes reproduced the issue. Most people stayed for the next ten."},
+        {"id": "announce_limits", "label": "Publish a narrower supported scope", "description": "Describe what invitations can reliably do. Replace the big demonstration with a small, repeatable example.", "cost": 550, "effects": {"hype": -6, "credibility": 7, "community": 3}, "after": "The example has two people and one door. Both people were invited."},
+        {"id": "repeat_baseline", "label": "Run the original case in front of players", "description": "Use the numbered baseline QA prepared in the first incident to show exactly what changed.", "cost": 500, "effects": {"credibility": 9, "debt": -5, "exposure": -3}, "after": "The recording includes the old failure before the corrected result. Players saved both timestamps.", "requires": "save_repro"}
+      ]
+    }
+  },
+  {
+    "id": "the_second_microphone",
+    "act": 2,
+    "scenario": "main",
+    "delay": 1,
+    "opening": {
+      "title": "The second microphone",
+      "source": "Minority Copy • Interview request",
+      "body": "Bram Quill and Tamsin Gloss want access to the same staff briefing. One expects to test a claim they challenged. The other wants to finish a package they sold before seeing it. Production can spare one developer.",
+      "options": [
+        {"id": "common_transcript", "label": "Give both a single briefing and publish the transcript", "description": "Use the scarce staff slot for a common record. Neither creator gets an exclusive account.", "cost": 900, "effects": {"credibility": 8, "hype": -3, "morale": -4}, "after": "The crew put one microphone between the guests. The transcript notes the silence after the first question."},
+        {"id": "decline_slots", "label": "Keep the developer on scheduled work", "description": "Leave both creators to cover old material. The milestone keeps its owner.", "cost": 0, "effects": {"hype": -4, "morale": 5, "community": -2}, "after": "Both channels went live anyway. One described a cancellation and one described a refusal."},
+        {"id": "qa_only", "label": "Offer independent QA notes to both channels", "description": "Let QA describe the test results without requiring the engineer to attend. The notes need an extra production review first.", "cost": 650, "effects": {"credibility": 5, "community": 4, "hype": 1, "morale": -3}, "after": "An unexciting sentence about version compatibility appeared twice under considerably more exciting thumbnails."}
+      ]
+    },
+    "followup": {
+      "title": "A disagreement with page numbers",
+      "source": "The Inventory Ledger • Media desk",
+      "body": "Both channels are now quoting the developer on a feature that was discussed as an estimate. Their clips begin six words apart. The press wants to know whether there is a record both audiences can see.",
+      "options": [
+        {"id": "narrow_confirmation", "label": "Confirm that the claim was an estimate", "description": "Set the boundary of what was said without extending the interview into another production slot.", "cost": 0, "effects": {"credibility": 3, "hype": -4, "community": -2}, "after": "The clarification ended one argument and supplied the title of another."},
+        {"id": "ask_guest", "label": "Bring both hosts into a facilitated correction", "description": "Pay a moderator to keep the correction on the claim in dispute. The event itself will draw attention.", "cost": 1300, "effects": {"credibility": 6, "hype": 6, "morale": -6}, "after": "The hosts agreed on the correction. The host of the event received most of the complaints."},
+        {"id": "technical_note", "label": "Publish a small technical note", "description": "Replace the interview debate with a public statement of what can be tested. Give up the promised follow-up segment.", "cost": 450, "effects": {"credibility": 6, "exposure": -5, "hype": -3}, "after": "The note included a short list of things that were out of scope. Someone filmed themselves reading it."},
+        {"id": "cite_page", "label": "Link to the original shared transcript", "description": "The joint briefing gave both channels the same source. A page number resolves the attribution directly.", "cost": 200, "effects": {"credibility": 9, "community": 5, "exposure": -6}, "after": "The correction was shorter than either clip. It included all six words.", "requires": "common_transcript"}
+      ]
+    }
+  },
+  {
+    "id": "borrowed_weekend",
+    "act": 2,
+    "scenario": "main",
+    "delay": 3,
+    "opening": {
+      "title": "The rota has a shadow",
+      "source": "Marta Bellwether • Capacity review",
+      "body": "Testing has discovered a second staff rota that gives the production team the same people on Saturday who are already listed for support. Both sheets say coverage confirmed. The engineer on both sheets has asked who confirmed it.",
+      "options": [
+        {"id": "unify_rota", "label": "Publish one rota with named coverage", "description": "Use four work points to reconcile staffing and publish the commitments staff agreed to take.", "cost": 700, "effects": {"morale": 8, "debt": -3, "hype": -3}, "after": "The new sheet makes the total hours visible. The total is small enough to be upsetting.", "work": 4},
+        {"id": "drop_saturday", "label": "Drop Saturday production and keep support", "description": "Protect current players or testers. The production column will lose a day it never actually had.", "cost": 0, "effects": {"morale": 7, "hype": -6, "community": 2}, "after": "The studio calendar sent a cancellation for a meeting nobody remembered accepting."},
+        {"id": "fund_cover", "label": "Buy paid coverage for one weekend", "description": "Solve the immediate staffing problem with short-term help. Handover time comes out of the team’s working week.", "cost": 1700, "effects": {"morale": 3, "debt": 3, "community": 5}, "after": "The temporary staff noticed two handover documents and asked which one was the current one."}
+      ]
+    },
+    "followup": {
+      "title": "The first uncovered shift",
+      "source": "Jo Merritt • Support handoff",
+      "body": "Support needs a decision about future weekend coverage. Someone has pasted the original production rota into the discussion. It includes a name whose last task that day was to request a day off.",
+      "options": [
+        {"id": "protect_queue", "label": "Protect essential support and shorten the opening hours", "description": "Use current coverage for the incidents that need a response. Some requests will wait longer.", "cost": 0, "effects": {"morale": 6, "community": -4, "credibility": 2}, "after": "The status page now says when people will hear back. The studio chose one time zone."},
+        {"id": "coverage_trial", "label": "Pay for a short coverage trial", "description": "Spend cash on a named rota for the next cycle. Give the team a chance to measure whether the help works.", "cost": 1600, "effects": {"community": 7, "morale": 3, "credibility": 2}, "after": "At the end of the trial, management counted closed tickets. Support counted people who stopped asking."},
+        {"id": "move_milestone", "label": "Move the milestone to protect predictable hours", "description": "Give up a public date to keep support open and make the technical plan credible.", "cost": 550, "effects": {"morale": 9, "hype": -8, "debt": -4, "credibility": 3}, "after": "The new date was chosen by the people who have to be in the room that day."},
+        {"id": "use_rota", "label": "Use the signed rota to choose what gets dropped", "description": "The earlier coverage agreement shows which work can move without losing the staffed shift.", "cost": 450, "effects": {"morale": 7, "debt": -5, "community": 4}, "after": "The producer removed an entire column from the plan. The names stayed the same.", "requires": "unify_rota"}
+      ]
+    }
+  },
+  {
+    "id": "the_borrowed_hall",
+    "act": 3,
+    "scenario": "main",
+    "delay": 2,
+    "opening": {
+      "title": "The borrowed hall",
+      "source": "Kit Morrow • Guild committee correspondence",
+      "body": "A guild from the original supporter drive wants a regular room in the Parish of Stars community. The studio has already used the guild’s name in a presentation about belonging. The guild is now asking who holds the keys.",
+      "options": [
+        {"id": "sign_charter", "label": "Write a shared charter with the original guild", "description": "Give them a say over the room and document how a second group could join. The studio loses some control over the program.", "cost": 1000, "effects": {"community": 9, "credibility": 4, "hype": -4}, "after": "The charter includes a clause on leaving the room in a usable state. The guild said it applies to the studio too."},
+        {"id": "withdraw_name", "label": "Remove the guild name from studio material", "description": "Avoid promising them a room the studio cannot administer. They are free to keep meeting on their own terms.", "cost": 0, "effects": {"hype": -6, "community": -3, "credibility": 3}, "after": "The guild asked for the edited copy and chose it as the image for their own announcement."},
+        {"id": "pilot_hall", "label": "Fund a limited community trial", "description": "Give the group a place to meet and collect evidence about ongoing moderation costs before offering the same to everyone.", "cost": 1300, "effects": {"community": 8, "hype": 4, "morale": -5}, "after": "The hall opened with fourteen people and one volunteer already asking how to hand over on Fridays."}
+      ]
+    },
+    "followup": {
+      "title": "Who gets a spare key",
+      "source": "Workshop Regulars • Open committee notes",
+      "body": "A second group has asked to use the guild room. The first group wants a clear rule and someone to report problems to. Marketing sees the request as evidence that the hall is ready to announce.",
+      "options": [
+        {"id": "limited_hours", "label": "Keep the current room and post public hours", "description": "Offer a schedule people can plan around and avoid taking on more groups immediately.", "cost": 0, "effects": {"community": 2, "hype": -4, "morale": 4}, "after": "The schedule has one opening each week. The people who come know where to find it."},
+        {"id": "hire_hosts", "label": "Fund staffed access for both groups", "description": "Put a name and a budget on the additional moderation work. The room becomes part of the studio’s service commitment.", "cost": 2000, "effects": {"community": 10, "credibility": 5, "morale": -3}, "after": "The door now lists whom to contact. One person described this as the first convincing feature announcement."},
+        {"id": "give_rooms", "label": "Let the groups host separate rooms", "description": "Give them more independence and provide a published route for serious disputes.", "cost": 700, "effects": {"community": 4, "credibility": 3, "exposure": -3}, "after": "The groups asked whether they could keep one joint evening. The shared calendar remained the useful thing."},
+        {"id": "apply_charter", "label": "Use the existing charter to add a second group", "description": "The first agreement already covers shared access. Put the same terms in front of both groups.", "cost": 500, "effects": {"community": 8, "credibility": 6, "morale": 5}, "after": "Both groups signed under the same rules. The studio was asked to renew its own signature too.", "requires": "sign_charter"}
+      ]
+    }
+  },
+  {
+    "id": "the_public_archive",
+    "act": 3,
+    "scenario": "main",
+    "delay": 2,
+    "opening": {
+      "title": "A home for the receipts",
+      "source": "Nessa Trace • Archive access request",
+      "body": "Supporters cannot find several early notices in the redesigned studio archive. Support has the original files. Communications has a proposed replacement reading list. A former backer wants to know what happens to links when the front page changes.",
+      "options": [
+        {"id": "preserve_links", "label": "Publish a durable archive index", "description": "Spend five work points on stable links and a visible change log. Old notices remain readable beside current ones.", "cost": 950, "effects": {"credibility": 9, "exposure": -4, "hype": -3}, "after": "The first index starts with a document the layout team had labeled obsolete. It has the most inbound links.", "work": 5},
+        {"id": "post_folder", "label": "Post the original folder with limited annotations", "description": "Give readers the files now without taking staff away from current work to curate them.", "cost": 0, "effects": {"credibility": 4, "community": 2, "exposure": 3}, "after": "A reader sorted the files by date. The order was different from the one staff had agreed on."},
+        {"id": "rebuild_summary", "label": "Commission a new annotated history", "description": "Pay for an easier way to understand the decisions. Readers will still need original records for disputed dates.", "cost": 1400, "effects": {"community": 6, "hype": 3, "morale": -3, "credibility": 2}, "after": "The draft describes several decisions as emerging. Support added dates to the sidebar."}
+      ]
+    },
+    "followup": {
+      "title": "It was in the attachment",
+      "source": "Receipt Keepers • Source request",
+      "body": "A citation in the studio’s new history leads to a filename readers cannot open. Someone has preserved a copy. They have offered it back on the condition the studio mark where it belongs.",
+      "options": [
+        {"id": "reattach", "label": "Attach the recovered file and date it", "description": "Correct the link directly and accept that readers will compare what they find with the latest account.", "cost": 0, "effects": {"credibility": 3, "exposure": 1, "hype": -2}, "after": "The link was repaired in one minute. The discussion took another evening."},
+        {"id": "crossreference", "label": "Pay staff to cross-reference missing files", "description": "Correct several notices at once. Existing readers will be able to tell which references they had relied on.", "cost": 1000, "effects": {"credibility": 8, "exposure": -5, "morale": -4}, "after": "Support added a column called Verified. It is empty where there is nothing to verify."},
+        {"id": "new_credits", "label": "Credit the supporter archive in the history", "description": "Thank the people who kept the records and bring their version of the chronology into the published account.", "cost": 650, "effects": {"community": 7, "credibility": 4, "hype": -3}, "after": "The supporters asked for the credit to link to their archive. It does."},
+        {"id": "apply_index", "label": "Add the recovered file to its stable index entry", "description": "The existing index records the missing notice and both versions of its title. Restore the attachment under the same address.", "cost": 250, "effects": {"credibility": 9, "exposure": -6, "community": 3}, "after": "The original citation works again. Its author posted one word: Fixed.", "requires": "preserve_links"}
+      ]
+    }
+  },
+  {
+    "id": "the_desk_after",
+    "act": 3,
+    "scenario": "main",
+    "delay": 3,
+    "opening": {
+      "title": "The desk after the announcement",
+      "source": "Ada Rusk • Long-term coverage request",
+      "body": "Ada Rusk wants to cover what happens after a studio makes its largest announcement. She asks who will answer old questions while the team stops to make the next thing. The person on the staffing chart has already been assigned to the next thing.",
+      "options": [
+        {"id": "publish_handover", "label": "Publish a named production and support handover", "description": "Reserve six work points to leave a working handoff, with public owners for the open commitments.", "cost": 950, "effects": {"credibility": 8, "debt": -4, "morale": 4, "hype": -4}, "after": "The handover names people rather than departments. One person has been asked to spell their name for publication.", "work": 6},
+        {"id": "hold_staff", "label": "Keep the existing owners and shorten the roadmap", "description": "Preserve the service the studio can staff and leave the next announcement with fewer talking points.", "cost": 0, "effects": {"morale": 7, "hype": -8, "credibility": 3}, "after": "There is a new space in the roadmap where the community used to look for a promise."},
+        {"id": "fund_overlap", "label": "Pay for a month of overlapping coverage", "description": "Keep old and new owners available while the plans change. The studio absorbs the short-term cost.", "cost": 1900, "effects": {"community": 8, "morale": 5, "credibility": 3}, "after": "The new owner answered a ticket in the same thread as the old owner. The question stayed answered."}
+      ]
+    },
+    "followup": {
+      "title": "The name beside the date",
+      "source": "Ada Rusk • Follow-up",
+      "body": "Rusk has brought back an open obligation from her first request. Her readers are following the person assigned to it rather than the next announcement. That person wants to know if they still have time budgeted for the work.",
+      "options": [
+        {"id": "maintain_scope", "label": "Keep the owner and publish a smaller update", "description": "Give them a useful answer with what the studio can already support. Keep capacity off the next announcement.", "cost": 0, "effects": {"hype": -5, "credibility": 3, "morale": 2}, "after": "The response fits in a paragraph. Rusk quoted the entire thing."},
+        {"id": "transition_grant", "label": "Fund a final transition sprint", "description": "Give staff cash and production time for a durable handoff. Customers will see less new work during the sprint.", "cost": 1350, "effects": {"debt": -6, "community": 7, "hype": -6}, "after": "The handoff notes now include how to resume the project from a fresh machine. That was the review."},
+        {"id": "honest_end", "label": "Mark the supported work as final", "description": "Give customers an honest plan for what the company will maintain. Say which future ideas are being retired.", "cost": 650, "effects": {"credibility": 7, "hype": -8, "community": 4}, "after": "The last line lists the date support will review the plan. Rusk put it in the headline."},
+        {"id": "replay_handover", "label": "Use the named handover to show continuing ownership", "description": "The record identifies a staff owner and the exact promise. Let the owner demonstrate what is still working.", "cost": 500, "effects": {"credibility": 10, "debt": -4, "community": 5}, "after": "The review reproduced one old claim and corrected another, with the owner present for both.", "requires": "publish_handover"}
+      ]
+    }
+  },
+  {
+    "id": "the_queue_keeps_time",
+    "act": 2,
+    "scenario": "launch_weekend",
+    "delay": 2,
+    "opening": {
+      "title": "The queue keeps the time",
+      "source": "Jo Merritt • Opening desk",
+      "body": "The public opening timetable lists three regions at the same hour. The staff schedule lists one shift. Jo has asked when each group actually expects to get in. They all have screenshots of the same announcement.",
+      "options": [
+        {"id": "stage_admissions", "label": "Stage admission windows and publish the order", "description": "Reserve six work points and create a public schedule support can use. Some players will wait later than they were offered.", "cost": 1150, "effects": {"debt": -4, "credibility": 6, "hype": -4, "community": -2}, "after": "The first person to reach the new window did so on the time printed in the notice.", "work": 6},
+        {"id": "quick_notice", "label": "Leave the opening order and post a delay notice", "description": "Protect the budget. Give players an acknowledgement while support works with the shift it already has.", "cost": 0, "effects": {"hype": -4, "community": -6, "morale": -3, "exposure": 2}, "after": "The notice has a timestamp even where it has no estimate."},
+        {"id": "hire_opening_cover", "label": "Pay for an extra opening shift", "description": "Improve coverage immediately, with a handover to people who have never met your customer queue.", "cost": 2000, "effects": {"community": 8, "morale": 3, "debt": 1, "hype": 2}, "after": "The new support shift opened a separate column for people who had already waited through the notice."}
+      ]
+    },
+    "followup": {
+      "title": "Everyone gets a second opening",
+      "source": "Receipt Keepers • Admission follow-up",
+      "body": "A group that missed the first window wants a second time they can rely on. Support knows what happened to its staffed hours. It would be useful to know what happened to everyone else’s.",
+      "options": [
+        {"id": "later_window", "label": "Open one staffed follow-up window", "description": "Use the time already budgeted for operations. Keep the window small enough to serve with the people you have.", "cost": 0, "effects": {"community": 4, "hype": -5, "credibility": 2}, "after": "The room filled without a new notice saying it had filled."},
+        {"id": "extra_sessions", "label": "Fund more admission sessions with support on duty", "description": "Spend on real sessions instead of a larger announcement. The next patch loses some preparation time.", "cost": 1550, "effects": {"community": 9, "morale": -4, "credibility": 3}, "after": "The session calendar shows the same hours as the staff schedule. Both were updated by the same person."},
+        {"id": "public_log", "label": "Release the opening incident log", "description": "Explain who waited and where staff could help. Give up space in the public update for the next milestone.", "cost": 600, "effects": {"credibility": 7, "exposure": -5, "hype": -4}, "after": "The report included time spent waiting. The opening presentation had used a different unit of time."},
+        {"id": "call_back_queue", "label": "Offer the handover list a reserved window", "description": "The extra shift recorded the players who waited through the original notice. Give them a time without making them prove they were there again.", "cost": 650, "effects": {"community": 9, "credibility": 5, "debt": -4}, "after": "The follow-up mail has one recipient group and one time. Jo asked why the first notice needed both logos.", "requires": "hire_opening_cover"}
+      ]
+    }
+  },
+  {
+    "id": "the_second_binder",
+    "act": 2,
+    "scenario": "independent_audit",
+    "delay": 2,
+    "opening": {
+      "title": "The second binder",
+      "source": "The Receipts Office • Review appointment",
+      "body": "The reviewer received a board packet with a summary of the original commitments and a second folder with the original commitments. Someone has helpfully described the first packet as the shorter version of the second. They have different dates.",
+      "options": [
+        {"id": "build_index", "label": "Build an independent cross-reference index", "description": "Reserve five work points and give the reviewer dated pointers to the actual promises. Records with no match stay marked unresolved.", "cost": 1000, "effects": {"credibility": 8, "exposure": -7, "hype": -5}, "after": "The index contains a small section titled No Supporting Record. It replaced a large section titled Clarification.", "work": 5},
+        {"id": "hand_binders", "label": "Hand over the two binders as filed", "description": "Avoid a sorting expense and let the reviewer identify unresolved differences. The supporting record travels with the summary.", "cost": 0, "effects": {"credibility": 3, "exposure": 3, "morale": 2}, "after": "The reviewer thanked the studio for the binders and asked which dates the company currently used."},
+        {"id": "audit_liaison", "label": "Fund a separate liaison for the document review", "description": "Pay a coordinator so engineering can keep its schedule. Staff still have to answer questions about decisions they did not write.", "cost": 1750, "effects": {"credibility": 6, "exposure": -5, "morale": -2}, "after": "The liaison asked for the person who maintains the schedule. Production offered three names, each for a different version."}
+      ]
+    },
+    "followup": {
+      "title": "Open items for sign-off",
+      "source": "The Receipts Office • Review summary",
+      "body": "The reviewer has separated a missed date from several unconfirmed ones. The board wants to close the entire review this week. There is one row where signing would mean asserting that an original promise has already been reconciled.",
+      "options": [
+        {"id": "retain_open", "label": "Keep the disputed row open", "description": "Put the outstanding question into the next review. Exposure remains until the studio can supply a defensible answer.", "cost": 0, "effects": {"credibility": 3, "exposure": 2, "hype": -4}, "after": "The row stayed in the minutes. Nobody could write that the question had gone away."},
+        {"id": "fund_review", "label": "Pay for a narrower second review", "description": "Let an independent reviewer compare that particular obligation with the studio record.", "cost": 1350, "effects": {"credibility": 7, "exposure": -8, "morale": -3}, "after": "The report is one page long and has an unusually short executive summary."},
+        {"id": "publish_diff", "label": "Publish the disagreement to the affected backers", "description": "Explain what is confirmed and where the company cannot currently make a claim.", "cost": 500, "effects": {"credibility": 6, "exposure": -5, "hype": -5}, "after": "The public copy uses the same footnote as the review. The board asked whether the footnote could be a link."},
+        {"id": "cite_index", "label": "Reconcile the one outstanding row against your evidence index", "description": "The earlier index has a dated source for the precise promise named in the review.", "cost": 450, "effects": {"credibility": 9, "exposure": -11, "community": 2}, "after": "The reviewer removed one open item. The next one stayed highlighted, as agreed.", "requires": "build_index"}
+      ]
+    }
+  },
+  {
+    "id": "the_returning_names",
+    "act": 3,
+    "scenario": "retention_bet",
+    "delay": 2,
+    "opening": {
+      "title": "The people who stopped logging in",
+      "source": "Jo Merritt • Retention interview notes",
+      "body": "Support contacted a sample of former players. They did not ask for a commemorative title. They asked how to find the people they used to play with, and whether anyone could tell them what had changed since last time.",
+      "options": [
+        {"id": "plan_return", "label": "Run a supported return session with named hosts", "description": "Reserve six work points and make a return path previous players can try with someone available to help.", "cost": 1200, "effects": {"community": 8, "debt": -3, "morale": -2, "credibility": 3}, "after": "Support wrote down which players got all the way into a session together. The report has a different total from the login graph.", "work": 6},
+        {"id": "leave_notes", "label": "Send a plain update to the former players", "description": "Explain which problems are resolved. Keep cash and staff available for the working game.", "cost": 0, "effects": {"credibility": 3, "community": 2, "hype": -3}, "after": "One player replied that they would forward it to their guild, if they could find the guild list."},
+        {"id": "fund_callback", "label": "Fund scheduled return calls", "description": "Give former players a contact for returning and keep the milestone schedule. The work lands on the same support desk.", "cost": 950, "effects": {"community": 6, "morale": -5, "hype": 3}, "after": "Support asked callers whether their old group was still playing. They got longer answers than the script allowed."}
+      ]
+    },
+    "followup": {
+      "title": "The second login is the one that matters",
+      "source": "Workshop Regulars • Return session report",
+      "body": "The first return figures have reached the board. Several people logged in once to check the mail and did not come back. Support has asked which of those people count as a recovering community.",
+      "options": [
+        {"id": "measure_returns", "label": "Report repeat visits in the next review", "description": "Treat the initial response as interest. It will take longer to say whether enough people stayed.", "cost": 0, "effects": {"credibility": 5, "hype": -5, "community": 1}, "after": "The board copy has a smaller number and a longer label."},
+        {"id": "extend_hosts", "label": "Fund an extra cycle of staffed sessions", "description": "Spend on the people helping others get back into play. Some support work elsewhere will wait.", "cost": 1650, "effects": {"community": 10, "debt": -2, "morale": -4}, "after": "The session with the highest repeat attendance was the one that kept the same host."},
+        {"id": "shift_support", "label": "Move staff toward existing player groups", "description": "Ask support to prioritize people trying to resume regular play, and keep acquisition announcements modest.", "cost": 600, "effects": {"community": 5, "morale": 3, "hype": -4, "credibility": 3}, "after": "The next update names two group activities and the times someone can help people reach them."},
+        {"id": "verify_group_rejoins", "label": "Expand the supported return path that players actually used", "description": "The named hosts recorded which groups played together a second time. Build the next session around that evidence.", "cost": 650, "effects": {"community": 9, "credibility": 6, "debt": -4}, "after": "The follow-up report has one row per returning group. The launch announcement had counted each person entering the door.", "requires": "plan_return"}
+      ]
+    }
+  }
+]

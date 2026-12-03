@@ -1,0 +1,353 @@
+{
+	"engine": "4.7.2-stable (official)",
+	"source_sha256": {
+		"res://simulation/campaign.gd": "4d6852f8ff7d7c9a861db86d78a7f52de025762e0be39ec3568420aec9edc12f",
+		"res://simulation/market.gd": "1f0ccc6c5405d8a237ad70b40c46e7a28ee94403ca83844f4cad6e9608d1d934",
+		"res://simulation/studio.gd": "81a1eb074b3dcbe2a6a33938a66f791c5d0660dbc458d67bfe8b20d90e8b7ca7",
+		"res://content/achievements.json": "e3c17e0f7e4e7a1531441af768b86cb221134aa14a86889db4f8373de54a1bad",
+		"res://content/base_crises.json": "794e447eea0856645d62ba24544b4ab35d0f644242a090d2024c0b611aaee6db",
+		"res://content/catalog.gd": "568881520c23c9fffaa488621444a3c635e5db9781e749f95f0edcfd614a45dc",
+		"res://content/full_crises.json": "555eb12ad3827e110933cf9aa8b786d07a5927701e2bd2731047a89900a3260c",
+		"res://content/narrative.gd": "0cd578b7f81cf6f3772eacfc71da79343cf0f6cc9cc9d61f2c3c84c9d55008f8",
+		"res://tests/balance.gd": "92eb6986e34a8a0cdb6832f65bc7c26c565fba20fe0597cd5646a82083f308cf",
+		"res://tests/campaign_policy.gd": "9ca421aa090767095816456c4a5252cadc498bde34662ab6b7e78d00f6df0a7a"
+	},
+	"sample_start_seeds": {
+		"training": 100079,
+		"holdout": 2013607
+	},
+	"sample_step": 1297,
+	"options": {
+		"report": "tests/balance-results.json"
+	},
+	"reports": {
+		"training": {
+			"forgiving": {
+				"development": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 979974.8828125,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 256,
+					"endings": {
+						"perpetual_alpha": 256
+					},
+					"funded_alpha_runs": 256,
+					"mean_cash": 1122529.65625,
+					"mean_credibility": 89.71484375,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 1004437.84765625,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 1102968.734375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			},
+			"standard": {
+				"development": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 836567.10546875,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 256,
+					"endings": {
+						"perpetual_alpha": 256
+					},
+					"funded_alpha_runs": 256,
+					"mean_cash": 972643.25,
+					"mean_credibility": 89.71484375,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 847984.87890625,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 948228.18359375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			},
+			"brutal": {
+				"development": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 692314.21484375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 256,
+					"endings": {
+						"perpetual_alpha": 256
+					},
+					"funded_alpha_runs": 256,
+					"mean_cash": 822683.40234375,
+					"mean_credibility": 89.71484375,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 694643.01953125,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 256,
+					"endings": {
+						"successful_release": 256
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 793722.52734375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			}
+		},
+		"holdout": {
+			"forgiving": {
+				"development": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 979233.09375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 64,
+					"endings": {
+						"perpetual_alpha": 64
+					},
+					"funded_alpha_runs": 64,
+					"mean_cash": 1124105.484375,
+					"mean_credibility": 89.5625,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 1004520.078125,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 1100777.546875,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			},
+			"standard": {
+				"development": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 835826.234375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 64,
+					"endings": {
+						"perpetual_alpha": 64
+					},
+					"funded_alpha_runs": 64,
+					"mean_cash": 974177.4375,
+					"mean_credibility": 89.5625,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 847988.34375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 946121.984375,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			},
+			"brutal": {
+				"development": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 691422.515625,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"promotion": {
+					"count": 64,
+					"endings": {
+						"perpetual_alpha": 64
+					},
+					"funded_alpha_runs": 64,
+					"mean_cash": 824036.265625,
+					"mean_credibility": 89.5625,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"balanced": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 694011.328125,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				},
+				"recovery": {
+					"count": 64,
+					"endings": {
+						"successful_release": 64
+					},
+					"funded_alpha_runs": 0,
+					"mean_cash": 791635.0625,
+					"mean_credibility": 100.0,
+					"mean_core_percent": 100.0,
+					"mean_refunds_due": 0.0,
+					"mean_ending_turn": 36.0
+				}
+			}
+		}
+	},
+	"ending_examples": {
+		"successful_release": {
+			"split": "training",
+			"seed": 100079,
+			"founder": "engineer",
+			"difficulty": "forgiving",
+			"strategy": "development",
+			"month": 36
+		},
+		"perpetual_alpha": {
+			"split": "training",
+			"seed": 100079,
+			"founder": "engineer",
+			"difficulty": "forgiving",
+			"strategy": "promotion",
+			"month": 36
+		}
+	},
+	"observations": [
+		"Standard holdout: development sustainable release 100.0%; promotion perpetual alpha 100.0%.",
+		"Endings absent from policy sample: [\"acquisition\", \"bankruptcy\", \"community_revolt\", \"regulatory_intervention\", \"studio_turnaround\"]."
+	],
+	"failures": [],
+	"elapsed_ms": 74133
+}

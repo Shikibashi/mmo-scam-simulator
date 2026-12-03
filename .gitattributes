@@ -1,0 +1,3 @@
+# Preserve the original font notices and the storefront CSV line endings.
+/assets/fonts/*-OFL.txt -text -whitespace
+/store/achievements/*.csv -text whitespace=cr-at-eol

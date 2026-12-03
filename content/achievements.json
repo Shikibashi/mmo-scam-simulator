@@ -1,0 +1,22 @@
+[
+  {"id":"first_month","name":"End of Month","description":"Close your first month at the studio.","hidden":false,"icon":"calendar"},
+  {"id":"first_promise","name":"Terms to Follow","description":"Announce your first public feature promise.","hidden":false,"icon":"pledge"},
+  {"id":"first_delivery","name":"As Described","description":"Finish development on a feature.","hidden":false,"icon":"package"},
+  {"id":"first_refund","name":"A Return to Form","description":"Pay your first refund.","hidden":false,"icon":"refund"},
+  {"id":"first_hire","name":"Add to Payroll","description":"Hire a new employee.","hidden":false,"icon":"badge"},
+  {"id":"first_crisis","name":"Approved Statement","description":"Resolve your first crisis.","hidden":false,"icon":"statement"},
+  {"id":"alpha_open","name":"Doors Temporarily Open","description":"Open the game to early access.","hidden":false,"icon":"door"},
+  {"id":"game_shipped","name":"Available Now","description":"Release the finished game.","hidden":false,"icon":"launch"},
+  {"id":"paid_the_bills","name":"Substantial Runway","description":"Hold at least $500,000 in studio cash.","hidden":false,"icon":"cash"},
+  {"id":"trust_restored","name":"On the Record","description":"Reach at least 85 credibility.","hidden":false,"icon":"microphone"},
+  {"id":"clean_code","name":"Nothing to Revert","description":"Bring technical debt to zero after month six.","hidden":false,"icon":"code"},
+  {"id":"big_audience","name":"One More Overflow Server","description":"Reach 15,000 backers.","hidden":false,"icon":"crowd"},
+  {"id":"promises_kept","name":"Three Items Closed","description":"Fulfill three public feature promises.","hidden":false,"icon":"checklist"},
+  {"id":"successful_release","name":"Post-Launch Support","description":"Finish a campaign with a sustainable release.","hidden":true,"icon":"medal"},
+  {"id":"perpetual_alpha","name":"Founder's Edition Forever","description":"Finish a campaign in perpetual alpha.","hidden":true,"icon":"loop"},
+  {"id":"acquisition","name":"The Other Exit","description":"Accept an eligible acquisition.","hidden":true,"icon":"handshake"},
+  {"id":"bankruptcy","name":"Final Expense Report","description":"Reach the bankruptcy ending.","hidden":true,"icon":"empty"},
+  {"id":"community_revolt","name":"Thread Locked by Popular Demand","description":"Reach the community revolt ending.","hidden":true,"icon":"megaphone"},
+  {"id":"regulatory_intervention","name":"Please Retain This Correspondence","description":"Reach the regulatory intervention ending.","hidden":true,"icon":"gavel"},
+  {"id":"studio_turnaround","name":"A Going Concern","description":"Rebuild the studio and finish with a sustainable release.","hidden":true,"icon":"trend"}
+]

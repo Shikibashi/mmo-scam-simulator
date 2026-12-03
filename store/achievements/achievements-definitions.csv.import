@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dwxpc1epjtb4"
+
+[deps]
+
+files=["res://store/achievements/achievements-definitions.permission.translation", "res://store/achievements/achievements-definitions.spoiler.translation", "res://store/achievements/achievements-definitions.archived.translation"]
+
+source_file="res://store/achievements/achievements-definitions.csv"
+dest_files=["res://store/achievements/achievements-definitions.permission.translation", "res://store/achievements/achievements-definitions.spoiler.translation", "res://store/achievements/achievements-definitions.archived.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

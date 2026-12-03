@@ -1,0 +1,80 @@
+[
+  {
+    "id": "showcase",
+    "title": "The build behind the curtain",
+    "source": "Suri Fenwick • Presentation review",
+    "body": "The showcase reel includes eight seconds of hands on a controller and four minutes from a camera path. The press invitation says ‘live play.’ Your producer says one room in the studio build is stable. The person who approved the invitation works for you.",
+    "min_month": 2,
+    "trigger": "always",
+    "options": [
+      {"id": "disclose", "label": "Replace the reel with a live room", "description": "Give engineering the stage and keep the invitation list. The uncut feed may be short enough to disqualify it as an event.", "cost": 550, "effects": {"hype": -8, "credibility": 10, "morale": 6, "exposure": -3}, "after": "The live feed lasted eleven minutes. A locked door received the first accurate review in the project's history."},
+      {"id": "reframe", "label": "Screen it as a design preview", "description": "Send a correction and let the press decide whether a glimpse of the target is worth covering.", "cost": 0, "effects": {"hype": 3, "credibility": -3, "community": -2, "exposure": 2}, "after": "The correction reached the livestream after the opening titles. Three people added it to their coverage. Everyone else linked to the footage."},
+      {"id": "cancel", "label": "Cancel and fund a playable build", "description": "Write off the showcase and give staff a clean week. Backers will have a lot of time to discuss why nobody is on stage.", "cost": 1200, "effects": {"hype": -12, "community": -4, "morale": 8, "debt": -8}, "after": "The team left the auditorium before the refunded catering arrived. They took the cold sandwiches back to the studio."}
+    ]
+  },
+  {
+    "id": "press_retraction",
+    "title": "A correction at full volume",
+    "source": "Good First Impressions • Editorial notice",
+    "body": "Tamsin Gloss previously called the studio's trades ‘player-tested.’ Her correction says she was shown a recording. The correction is trending. The booking note confirms she was scheduled for access, but the access log is missing the date she supplied.",
+    "min_month": 3,
+    "trigger": "showcase_history",
+    "options": [
+      {"id": "publish_notes", "label": "Publish the original briefing", "description": "Let readers see what was said and what was inferred. The notes also reveal what was owed to a sponsor.", "cost": 350, "effects": {"credibility": 7, "hype": -4, "exposure": -2}, "after": "The briefing's narrowest sentence was quoted widely. Nobody reproduced the chart on the following page."},
+      {"id": "correct_together", "label": "Offer Gloss a joint correction", "description": "Keep the relationship, concede the point, and give both audiences one link to argue over.", "cost": 800, "effects": {"hype": 5, "community": 4, "credibility": 2, "morale": -2}, "after": "They agreed to one correction and issued it under two different titles."},
+      {"id": "decline", "label": "Leave the correction in place", "description": "Spend no money and let the public decide which account stands. Support will see the unanswered questions first.", "cost": 0, "effects": {"hype": -3, "credibility": -5, "community": -2, "exposure": 2}, "after": "Support added an article called ‘Archived Interviews.’ It quickly became the most visited part of the site."}
+    ]
+  },
+  {
+    "id": "founder_badges",
+    "title": "The founding class",
+    "source": "Founding Circle • Open thread",
+    "body": "People who paid for the first supporter tier want a visible distinction inside the game. New backers are asking whether the distinction affects access. The proposal has no cost estimate, but it has a very finished icon.",
+    "min_month": 3,
+    "trigger": "always",
+    "options": [
+      {"id": "ceremony", "label": "Give founders a place in the opening credits", "description": "Recognize the founding cohort with a specific, limited promise.", "cost": 450, "effects": {"community": 5, "credibility": 5, "hype": -2}, "after": "The credits committee immediately received forty-seven requests to be credited before the committee."},
+      {"id": "committee", "label": "Ask founders to propose a charter", "description": "Commit to hearing proposals. The argument may buy time and settle very little.", "cost": 0, "effects": {"hype": 5, "community": 2, "credibility": -4, "morale": -2}, "after": "The charter's table of contents contains a section on expulsion."},
+      {"id": "rewards", "label": "Budget an exclusive lobby", "description": "Give the strongest supporters a tangible perk. It will have its own maintenance cost and make the distinction harder to explain.", "cost": 1250, "effects": {"hype": 8, "community": -4, "debt": 5, "exposure": 4}, "after": "The lobby was described as ornamental. The advertisement devoted the top third of the page to access."}
+    ]
+  },
+  {
+    "id": "refund_wave",
+    "title": "The queue has organized",
+    "source": "Receipt Keepers • Coordinated request",
+    "body": "A group of backers sent one letter, one spreadsheet, and several hundred variations of the same question. Some entries are duplicates. Some have been waiting since the studio first described the date as firm.",
+    "min_month": 4,
+    "trigger": "refund_pressure",
+    "options": [
+      {"id": "fund_review", "label": "Fund a review and publish the queue", "description": "Pay for case work and publish aggregate totals. Recognition is expensive even before an individual request clears.", "cost": 1100, "effects": {"credibility": 9, "community": 6, "exposure": -8, "hype": -4}, "after": "The published queue included a column called ‘Last Heard From Us.’ The support team asked to keep the column."},
+      {"id": "delegate", "label": "Give support a public response date", "description": "State when backers will hear from you. They're already keeping a table of dates.", "cost": 0, "effects": {"morale": -4, "community": -4, "credibility": -2, "exposure": 5}, "after": "A supporter added the response date to the shared calendar beside the delivery date. The colors match."},
+      {"id": "third_party", "label": "Bring in an independent case reviewer", "description": "Give up control over the public wording in return for some distance and a credible process.", "cost": 2000, "effects": {"credibility": 11, "community": 1, "morale": 6, "exposure": -11, "hype": -7}, "after": "The reviewer's first public statement consisted of the sentence ‘I have the files.’ It was the best-received statement all month."}
+    ]
+  },
+  {
+    "id": "after_hours",
+    "title": "There are two Sundays in this estimate",
+    "source": "Marta Bellwether • Internal mail",
+    "body": "The milestone spreadsheet assumes two weekend days. The team's calendar describes them as voluntary. A status update from last month refers to them as already spent. The format, Marta notes, appears to be consistent across departments.",
+    "min_month": 4,
+    "trigger": "production_strain",
+    "options": [
+      {"id": "replan", "label": "Replan around the hours you have", "description": "Give staff their weekends and absorb the public difference in dates.", "cost": 600, "effects": {"hype": -7, "credibility": 4, "morale": 12, "debt": -5}, "after": "For the first time, the timeline went through the weekend without passing through the office."},
+      {"id": "hold", "label": "Hold the published milestone", "description": "Keep attention on the release. The schedule will be met in the way an empty box can be met by ticking it.", "cost": 0, "effects": {"hype": 7, "morale": -12, "debt": 6, "exposure": 2}, "after": "Six meetings were booked to support the deadline. None had a finish time."},
+      {"id": "contract", "label": "Bring in short-term production help", "description": "Pay for coverage this month. The new people will ask the existing people how everything works.", "cost": 1600, "effects": {"hype": 2, "morale": 5, "debt": -9}, "after": "The contractors asked for onboarding material. After receiving it, they rewrote the onboarding material."}
+    ]
+  },
+  {
+    "id": "creator_feud",
+    "title": "Two channels, one audience",
+    "source": "Minority Copy • Reply to Vesper's Window",
+    "body": "Bram Quill called Iona Vesper the studio's unpaid press office. Iona posted the invoices for a small fan event and asked why Quill was listed as a guest. Both want a staff member on their next stream. Neither has provided the proposed running order.",
+    "min_month": 5,
+    "trigger": "public_attention",
+    "options": [
+      {"id": "open_qa", "label": "Schedule a moderated public Q&A", "description": "Give two rival audiences access to the same staff account and set published ground rules.", "cost": 750, "effects": {"hype": 4, "credibility": 6, "community": 4, "morale": -3}, "after": "The Q&A ended on time. Both creators uploaded the other one's final question."},
+      {"id": "stay_out", "label": "Keep staff off both shows", "description": "Avoid granting either creator a victory. Each can still book a previous employee.", "cost": 0, "effects": {"hype": -4, "community": -5, "morale": 3}, "after": "Both broadcasts ran anyway. The most quoted speaker was the chair reserved for the studio."},
+      {"id": "cut_preview", "label": "Give both channels the same preview", "description": "Move the argument to a concrete deliverable and accept that each camp will view the footage as a test of loyalties.", "cost": 950, "effects": {"hype": 8, "credibility": 1, "community": -2, "debt": 4}, "after": "They posted the same footage within seconds of one another. It did exceptionally well on both sides."}
+    ]
+  }
+]

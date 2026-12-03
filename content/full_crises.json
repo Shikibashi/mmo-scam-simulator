@@ -1,0 +1,236 @@
+[
+  {
+    "id": "staff_leak",
+    "title": "The minutes are now public",
+    "source": "Exit Interview • Ex-staff newsletter",
+    "body": "Oren Vale posted a handover thread containing dates and a slide marked ‘for discussion.’ One alleged message is clearly from a scheduling bot. The message beside it describes a milestone the public was told had passed.",
+    "min_month": 7,
+    "trigger": "credibility_gap",
+    "options": [
+      {"id": "publish_timeline", "label": "Publish a dated account of the milestone", "description": "Let staff correct the record. The correction will be useful to readers who already suspect the dates.", "cost": 650, "effects": {"credibility": 11, "exposure": -6, "hype": -8, "morale": 4}, "after": "The account included the word ‘late.’ Several outlets reproduced the word in quotation marks."},
+      {"id": "ask_for_context", "label": "Invite Vale to submit context", "description": "Open the record to a former employee whose prior requests have gone unanswered. This leaves him free to describe the invitation.", "cost": 0, "effects": {"community": -2, "credibility": 3, "morale": -4, "exposure": 1}, "after": "Vale sent three calendar invites and a note asking to be included on the last one."},
+      {"id": "workplace_review", "label": "Commission a workplace review", "description": "Pay for something staff have wanted since before the leak. It cannot settle who knew what about the game.", "cost": 2400, "effects": {"morale": 14, "exposure": -3, "credibility": 2, "hype": -4}, "after": "The interviewer found that the staff kitchen was unofficially called the record of decisions."}
+    ]
+  },
+  {
+    "id": "material_library",
+    "title": "The asset already had a title",
+    "source": "The Patch Record • Request for comment",
+    "body": "A reader recognized a visual centerpiece in the latest announcement. It appears in a licensed effects library. Production says the gameplay system underneath it is in development. The artist's credit is visible if you pause during a fade.",
+    "min_month": 7,
+    "trigger": "promised_feature",
+    "options": [
+      {"id": "annotate", "label": "Publish the component credits", "description": "Name the source and explain what engineering still has to do. The original claim will be printed beside the list.", "cost": 450, "effects": {"credibility": 8, "hype": -6, "exposure": -5}, "after": "The asset author thanked the studio for the credit and corrected the number of shaders."},
+      {"id": "replace", "label": "Commission a new visual package", "description": "Give the art team a visible deliverable. Original effects will leave the missing world logic exactly where it was.", "cost": 2300, "effects": {"hype": 8, "credibility": -4, "debt": 5, "morale": -4}, "after": "The showcase now looks different. A community wiki has finished documenting the differences."},
+      {"id": "pause", "label": "Pull the trailer while art reviews it", "description": "Save the commission fee and give the artists time. A missing trailer is also a headline.", "cost": 0, "effects": {"hype": -9, "community": -2, "morale": 5, "credibility": -1}, "after": "The removed trailer has become the most carefully archived thing the studio has produced."}
+    ]
+  },
+  {
+    "id": "rival_first",
+    "title": "Their first door opens",
+    "source": "The Inventory Ledger • Rival watch",
+    "body": "A rival put its advertised feature on public servers. Some of the systems visible in the test are simple, but a publication has called them functional. Your board wants an answer to a comparative table it commissioned last quarter.",
+    "min_month": 8,
+    "trigger": "rival_progress",
+    "options": [
+      {"id": "change_scope", "label": "Narrow the release around your best work", "description": "Tell backers which work will ship together. It also tells them which comparison to make today.", "cost": 400, "effects": {"hype": -9, "credibility": 7, "debt": -7, "morale": 5}, "after": "The revised comparison has fewer rows and the first one the team can reproduce."},
+      {"id": "praise", "label": "Congratulate the rival publicly", "description": "Borrow no technical claims. The press can use the compliment as the second paragraph of a story about you.", "cost": 0, "effects": {"hype": -5, "credibility": 4, "community": -1}, "after": "The rival replied with a heart. The board's chart did not have a column for it."},
+      {"id": "advance", "label": "Fund a competitive development sprint", "description": "Trade production headroom for a timely update. Overtime will affect work already scheduled.", "cost": 1700, "effects": {"hype": 10, "morale": -8, "debt": 7, "community": 3}, "after": "The sprint review features an excellent comparison slide. Staff have requested a sprint review without the slide."}
+    ]
+  },
+  {
+    "id": "presenter_quits",
+    "title": "Please remove my name",
+    "source": "Production • Calendar cancellation",
+    "body": "Your lead programmer resigned from the presentation roster three days before the venue opens. The forwarded exit notice has already been quoted as a studio resignation. Engineering can spare a substitute or keep the current milestone on course.",
+    "min_month": 8,
+    "trigger": "staff_pressure",
+    "options": [
+      {"id": "present_yourself", "label": "Take the technical slot yourself", "description": "You know the audience. Answering detailed questions about the build will require preparation.", "cost": 0, "effects": {"hype": 4, "credibility": -6, "exposure": 5, "morale": 4}, "after": "The founder described packet loss as a strategic challenge. Network engineering has asked to borrow the strategy for tomorrow."},
+      {"id": "reschedule", "label": "Reschedule the technical segment", "description": "Protect production time and pay the venue change. The audience will see the timetable change first.", "cost": 850, "effects": {"hype": -8, "community": -3, "morale": 8, "debt": -4}, "after": "The venue offered to sell the empty slot back as a networking break."},
+      {"id": "protect_demo", "label": "Fund a small independent tech briefing", "description": "Pay for an external facilitator and make the build available to a smaller group.", "cost": 1500, "effects": {"credibility": 8, "hype": -2, "morale": 1, "debt": -2}, "after": "There were fewer attendees than unpaid presenters in the original booking. Everyone was able to ask a question."}
+    ]
+  },
+  {
+    "id": "public_spreadsheet",
+    "title": "No one requested the formula",
+    "source": "Receipt Keepers • Shared ledger",
+    "body": "A backer modeled your runway from public pledge totals and company updates. The model includes the studio's rent twice and assumes staff are free. Several of its other assumptions look uncomfortably close.",
+    "min_month": 9,
+    "trigger": "cash_pressure",
+    "options": [
+      {"id": "release_summary", "label": "Release a verified spending summary", "description": "Pay for review and let the public compare the real expense categories with the original pledge targets.", "cost": 950, "effects": {"credibility": 9, "exposure": -5, "community": 4, "hype": -3}, "after": "The crowd corrected the first month's rent and began asking about the fifth month's contractors."},
+      {"id": "single_error", "label": "Write to the author about the duplicate", "description": "Correct something you can verify without publishing the company's bank position.", "cost": 0, "effects": {"community": 1, "credibility": 2, "exposure": 2}, "after": "The author removed the duplicate. The remaining range in the spreadsheet became narrower."},
+      {"id": "town_hall", "label": "Host an open budget meeting", "description": "Bring production and finance together to explain the forecast. Staff will hear all the questions at once.", "cost": 1100, "effects": {"hype": 5, "credibility": 5, "morale": -5, "community": 5}, "after": "An attendee asked what the balance would be on the day the game shipped. Finance asked production to unmute."}
+    ]
+  },
+  {
+    "id": "friday_build",
+    "title": "The last good Friday",
+    "source": "Build systems • Release note",
+    "body": "The public test is due. The stable build omits several talking points. The candidate includes all of them except the ability to reconnect after a crash. Both files have been called final in different threads.",
+    "min_month": 9,
+    "trigger": "production_strain",
+    "options": [
+      {"id": "stable", "label": "Publish the smaller stable build", "description": "Opt for a working session and describe the missing pieces plainly.", "cost": 600, "effects": {"hype": -6, "credibility": 8, "morale": 4, "debt": -5}, "after": "A screenshot of the loading screen was followed, unusually, by a screenshot of the game."},
+      {"id": "candidate", "label": "Open the candidate to volunteers", "description": "Let enthusiasts see the wider build. If it fails publicly, they will provide the most detailed records.", "cost": 500, "effects": {"hype": 8, "community": 3, "debt": 7, "exposure": 4, "morale": -6}, "after": "The defect tracker received a very good report titled ‘Everyone Is Standing In Me.’"},
+      {"id": "hold", "label": "Hold the build at the current gate", "description": "Publish the reason and keep both builds inside the studio. The public test stays missing.", "cost": 0, "effects": {"hype": -8, "community": -4, "morale": 5, "credibility": 2}, "after": "The hold notice had room for an estimated date. Engineering left that line blank."}
+    ]
+  },
+  {
+    "id": "patch_record",
+    "title": "A sentence from the archived page",
+    "source": "The Patch Record • Editor's email",
+    "body": "Nessa Trace has asked why a sentence from the original campaign page no longer appears on the homepage. The archived page is genuine. The sentence was written before some of the current team worked here. The two facts can be true on the same day.",
+    "min_month": 10,
+    "trigger": "late_promise",
+    "options": [
+      {"id": "timeline", "label": "Give Trace a dated change log", "description": "Show the original claim and the subsequent decisions. People can make up their minds with better records.", "cost": 500, "effects": {"hype": -5, "credibility": 9, "exposure": -7}, "after": "The finished article includes a box called ‘What the Studio Says Now.’ Readers began at the other box."},
+      {"id": "short_reply", "label": "Confirm the page is authentic", "description": "Answer the narrow question. Your players will still want a forward plan.", "cost": 0, "effects": {"credibility": 2, "community": -3, "hype": -3}, "after": "Trace attributed the sentence correctly. The most circulated version puts the two publication dates side by side."},
+      {"id": "show_trial", "label": "Invite a supervised feature trial", "description": "Offer partial working evidence and pay the production cost. The invitation itself creates a public appointment.", "cost": 1450, "effects": {"hype": 7, "credibility": 3, "morale": -4, "debt": 4}, "after": "Trace tested exactly what the invitation listed, which proved to be the disputed detail."}
+    ]
+  },
+  {
+    "id": "subscriber_vote",
+    "title": "What exactly did the poll decide?",
+    "source": "Community team • Vote summary",
+    "body": "A survey offered two directions for the game. Supporters believe the winner is binding. Design treats it as research. The poll was open to people who have never run the build and closed before the last region woke up.",
+    "min_month": 10,
+    "trigger": "public_attention",
+    "options": [
+      {"id": "advisory", "label": "Publish the result as advisory", "description": "Clarify responsibility and disappoint the people who already adopted the result as a name.", "cost": 0, "effects": {"credibility": 3, "community": -6, "morale": 4}, "after": "The winning camp retained its name. Meetings began in a voice channel called ‘Implementation.’"},
+      {"id": "implement", "label": "Fund a limited trial of the winning pitch", "description": "Give the result a real test and accept another workstream inside the existing calendar.", "cost": 1000, "effects": {"community": 8, "hype": 5, "debt": 6, "morale": -5}, "after": "Both sides cite the trial as evidence that the studio should have asked a different question."},
+      {"id": "invite_losers", "label": "Fund workshops for both groups", "description": "Pay for more representative input. Studio staff will have to adjudicate what backers learn about one another.", "cost": 1500, "effects": {"community": 6, "credibility": 7, "morale": -1, "hype": -2}, "after": "The workshops agreed on a loading-screen option and a firm date for disagreeing again."}
+    ]
+  },
+  {
+    "id": "lightning_round",
+    "title": "Four questions in nine minutes",
+    "source": "Flint in Frame • Booking desk",
+    "body": "Milo Flint has booked a debate between you and a developer from the competing studio. No one asked whether the developer had agreed. The publisher of a previously recorded clip wants first rights to the studio's reply.",
+    "min_month": 11,
+    "trigger": "public_attention",
+    "options": [
+      {"id": "talk", "label": "Accept the booking", "description": "Take an audience you couldn't afford to buy. Its host decides when it is time to move on.", "cost": 300, "effects": {"hype": 11, "credibility": -4, "community": -1, "exposure": 4}, "after": "Flint uploaded a nine-minute interview and an eleven-minute excerpt."},
+      {"id": "staff_log", "label": "Post engineering's written answers", "description": "Give people durable answers. It costs something to produce them, and they do poorly in a thumbnail.", "cost": 700, "effects": {"hype": -2, "credibility": 7, "community": 2, "morale": 1}, "after": "The written answers attracted fewer viewers and more questions with line numbers."},
+      {"id": "decline", "label": "Decline the slot", "description": "Protect staff time and keep your availability out of the running order.", "cost": 0, "effects": {"hype": -5, "community": -1, "morale": 3}, "after": "The host announced that you had left the debate. This was the first time you had heard a start time."}
+    ]
+  },
+  {
+    "id": "private_test",
+    "title": "The invited public",
+    "source": "Workshop Regulars • Test roster review",
+    "body": "The test group has roughly the same hardware, time zone, and level of enthusiasm. Engineering points out that only enthusiasm was part of the selection criteria. Backers who work evenings have started a test group of their own.",
+    "min_month": 11,
+    "trigger": "always",
+    "options": [
+      {"id": "broaden", "label": "Fund a broader pilot", "description": "Buy support time and invite people who will find unfamiliar defects.", "cost": 1350, "effects": {"credibility": 8, "debt": -6, "community": 4, "hype": -3}, "after": "The first overseas tester proved that the build believed Thursday was a permission level."},
+      {"id": "repeat", "label": "Retain the existing test group", "description": "Keep historical comparisons and stay on budget. The testers know many of the workarounds by heart.", "cost": 0, "effects": {"hype": 3, "credibility": -3, "community": -4, "debt": 4}, "after": "The team recorded an unusually high completion rate and three separate explanations for it."},
+      {"id": "publish_method", "label": "Publish the test's limits and recruit volunteers", "description": "Set honest expectations and accept that volunteer testing will arrive on the volunteer timetable.", "cost": 550, "effects": {"credibility": 5, "community": 5, "morale": -3, "debt": -2}, "after": "The first new application asked whether ‘no experience’ meant the game or the company."}
+    ]
+  },
+  {
+    "id": "rusk_walkout",
+    "title": "The expert left before lunch",
+    "source": "Rusk's Build Notes • Published visit log",
+    "body": "Ada Rusk left a studio tour halfway through the roadmap discussion. She says she did everything on the proposed agenda except speak to a developer. The visit coordinator claims several engineers were present.",
+    "min_month": 12,
+    "trigger": "credibility_gap",
+    "options": [
+      {"id": "second_visit", "label": "Schedule an engineer-led second visit", "description": "Ask the people doing the work to show it. A production day will move and the tour might be short.", "cost": 900, "effects": {"credibility": 10, "hype": -4, "morale": -2}, "after": "Rusk wrote six sentences about a working feature and nine sentences about the tea."},
+      {"id": "publish_agenda", "label": "Publish the itinerary and attendee list", "description": "Answer the published criticism in the studio's own language. The headings say very little about who could speak.", "cost": 300, "effects": {"hype": 4, "credibility": -4, "exposure": 3, "morale": -3}, "after": "The agenda listed engineering between a break and a fire drill. Rusk has thanked the studio for confirming the sequence."},
+      {"id": "allow_account", "label": "Let the account stand", "description": "Leave the team to work and give up the public frame for this visit.", "cost": 0, "effects": {"hype": -4, "credibility": -2, "morale": 4}, "after": "The visit logo was removed from the reception screen the following afternoon."}
+    ]
+  },
+  {
+    "id": "transfer_list",
+    "title": "The departing class",
+    "source": "People operations • Staffing note",
+    "body": "Two staff have asked whether a promised milestone would still be their responsibility if their handover date arrived first. Their manager asked whether a handover date could be called a milestone. Nobody wrote down the answer.",
+    "min_month": 12,
+    "trigger": "staff_pressure",
+    "options": [
+      {"id": "retention", "label": "Fund a retention package", "description": "Put money behind keeping the current team. Staff further from the exit may notice the terms.", "cost": 2200, "effects": {"morale": 13, "debt": -6, "credibility": -1}, "after": "The next all-staff meeting drew particular attention to the relationship between retention and leaving."},
+      {"id": "handover", "label": "Protect time for formal handovers", "description": "Keep the long-term cost down while doing less visible work this month.", "cost": 700, "effects": {"hype": -5, "morale": 6, "debt": -10}, "after": "There is now a manual for a system whose owner used to insist it was self-explanatory."},
+      {"id": "absorb", "label": "Redistribute responsibilities internally", "description": "Protect cash. The people appointed to two roles will keep track of which version of their job they are on.", "cost": 0, "effects": {"morale": -10, "debt": 8, "hype": 2}, "after": "A new meeting was created to coordinate the handover meetings. It is run by someone who is still on the list."}
+    ]
+  },
+  {
+    "id": "volunteer_contact",
+    "title": "Someone put support on the wiki",
+    "source": "Len Vann • Moderation note",
+    "body": "A volunteer compiled months of recurring support questions. The answers are accurate, and a few are answerable only because they quote private messages. The volunteer has asked to see the official version you're planning to replace it with.",
+    "min_month": 13,
+    "trigger": "refund_pressure",
+    "options": [
+      {"id": "credit", "label": "Hire the volunteer to edit a public version", "description": "Pay to preserve useful work and establish proper boundaries around private conversations.", "cost": 1250, "effects": {"community": 10, "morale": 4, "exposure": -4, "hype": -2}, "after": "The official version puts acknowledgments above the support hours. Both are longer than they used to be."},
+      {"id": "responses", "label": "Release your own public answers", "description": "Take full responsibility for what the studio promises. It will take more work to earn the trust attached to the old answers.", "cost": 800, "effects": {"credibility": 6, "community": 2, "exposure": -3, "morale": -3}, "after": "The new page answers three questions the old page couldn't. Its fourth answer is a link to the old page."},
+      {"id": "invite_edit", "label": "Ask for the private quotes to be removed", "description": "Keep the community project alive and trust its editor to give up the evidence attached to it.", "cost": 0, "effects": {"community": -4, "credibility": -1, "exposure": 2, "morale": 1}, "after": "The quotes now read ‘the studio informed me.’ Several of the letters were kept for the next request."}
+    ]
+  },
+  {
+    "id": "verification_letter",
+    "title": "Please certify the attached dates",
+    "source": "Receipts Office • Records request",
+    "body": "A records office wants copies of four public announcements, the underlying schedules, and an explanation of any significant difference. The box at the top warns about incomplete responses. The box that matters says the case is at its preliminary stage.",
+    "min_month": 13,
+    "trigger": "exposure_pressure",
+    "options": [
+      {"id": "produce_records", "label": "Fund a complete factual response", "description": "Protect the team's accounts and give the office a dated reply. The response may be quoted back to the studio.", "cost": 1700, "effects": {"exposure": -14, "credibility": 5, "hype": -6}, "after": "The acknowledgment states that the records were received. The studio finds this reassuring until it reads the second page."},
+      {"id": "extend", "label": "Request a formal extension", "description": "Take time to retrieve the records. The underlying concern and the next deadline both stay on the books.", "cost": 0, "effects": {"exposure": 6, "credibility": -2, "morale": -2}, "after": "The extension arrived with a list of records the office had already found."},
+      {"id": "remediate", "label": "Fund a remediation review", "description": "Put money behind correcting current obligations. Public attention will shift to what needed fixing.", "cost": 2700, "effects": {"exposure": -19, "community": 7, "credibility": 5, "hype": -10}, "after": "The board requested that the remediation schedule have better dates than the original schedule."}
+    ]
+  },
+  {
+    "id": "physical_reward",
+    "title": "Fulfillment is a separate contract",
+    "source": "Suri Fenwick • Procurement note",
+    "body": "The early campaign offered a printed atlas. The pages exist, the maps have changed, and the quoted postage assumes nobody lives very far away. There is a delivery estimate for the atlas and no reason to believe it shares a date with the game.",
+    "min_month": 14,
+    "trigger": "backer_scale",
+    "options": [
+      {"id": "print", "label": "Print the atlas and include the corrections", "description": "Honor the collectible as an account of the world as it once was. The freight bill is today's problem.", "cost": 2400, "effects": {"community": 10, "credibility": 6, "hype": 3, "exposure": -2}, "after": "The revised atlas includes a fold-out sheet explaining why the fold-out sheet exists."},
+      {"id": "digital_offer", "label": "Offer an optional digital version", "description": "Spend less and give backers a real choice. Anyone waiting for a parcel will still be waiting.", "cost": 750, "effects": {"community": 3, "credibility": 4, "hype": -1}, "after": "The document was downloaded twice by the printer and widely by the people who asked for the printed version."},
+      {"id": "forecast", "label": "Publish a new fulfillment estimate", "description": "Retain cash and explain which estimates have changed. The previous dates remain part of the record.", "cost": 0, "effects": {"community": -7, "credibility": -4, "exposure": 4}, "after": "A backer offered to mail the studio a copy of its first delivery estimate."}
+    ]
+  },
+  {
+    "id": "maintenance_window",
+    "title": "The service is still technically live",
+    "source": "On-call rota • Incident summary",
+    "body": "During the last public session the game accepted logins and then forgot most of them. The status page counted the first part as uptime. Engineering says the fastest fix is a scheduled interruption with enough time to confirm the data.",
+    "min_month": 15,
+    "trigger": "released",
+    "options": [
+      {"id": "schedule", "label": "Schedule the outage and take the time", "description": "Repair the problem and give players a period they can plan around.", "cost": 1000, "effects": {"hype": -4, "credibility": 7, "community": 4, "debt": -12, "morale": 4}, "after": "For six hours the status page recorded the outage in exactly the way players had been describing it."},
+      {"id": "short", "label": "Authorize a short maintenance window", "description": "Keep most of the calendar intact. The team may fix the symptom now and reopen the cause later.", "cost": 500, "effects": {"debt": -4, "community": 2, "morale": -5, "exposure": 2}, "after": "The operational review names the same issue twice so the second one can be assigned to next month."},
+      {"id": "monitor", "label": "Keep the servers open and monitor the fault", "description": "Hold the existing test schedule and let support carry the remaining uncertainty.", "cost": 0, "effects": {"hype": 4, "community": -8, "credibility": -4, "debt": 7, "morale": -7}, "after": "Support's first message now asks whether the customer remembers having had a character."}
+    ]
+  },
+  {
+    "id": "merger_scope",
+    "title": "What survives an acquisition",
+    "source": "Board correspondence • Draft term sheet",
+    "body": "Flax Meridian Holdings has expressed interest in the brand and audience. The draft names four assets. Payroll is listed under liabilities. The production team asked whether anyone will buy the game as a game.",
+    "min_month": 16,
+    "trigger": "commercial_attention",
+    "options": [
+      {"id": "protect_team", "label": "Fund a team-retention proposal", "description": "Pay for a more expensive conversation and give staff a chance to insist on terms.", "cost": 1500, "effects": {"morale": 10, "credibility": 4, "hype": -2}, "after": "A new term sheet lists employees by team. It still does not list them in the same place as the audience."},
+      {"id": "no_comment", "label": "Decline to discuss negotiations", "description": "Retain the buyer's attention and let staff read their own reflections in the silence.", "cost": 0, "effects": {"morale": -6, "community": -2, "hype": 3}, "after": "A staff member pinned the assurance that ‘nothing changes today’ to tomorrow's meeting."},
+      {"id": "update", "label": "Publish a continuity statement", "description": "Take public responsibility for ongoing commitments. The buyer will be able to read the statement too.", "cost": 600, "effects": {"community": 7, "credibility": 5, "exposure": -3, "hype": -3}, "after": "Coverage added that the promise would be good under new ownership, provided new ownership made it."}
+    ]
+  },
+  {
+    "id": "returning_players",
+    "title": "Your welcome back email worked",
+    "source": "Player support • Returning cohort",
+    "body": "Lapsed players came back after the update and discovered their guilds had been archived. Support can restore most guilds by hand. Some of them belonged to people who still get mentioned in the forums.",
+    "min_month": 16,
+    "trigger": "released",
+    "options": [
+      {"id": "restore", "label": "Restore guilds and publish the limits", "description": "Spend the support budget on continuity. People are patient with a named problem and less patient with a queue.", "cost": 1600, "effects": {"community": 11, "credibility": 7, "debt": -4, "hype": -2}, "after": "The first restored guild voted to return its hall to exactly the condition it was in when everybody left."},
+      {"id": "archive_only", "label": "Keep a read-only guild archive", "description": "Preserve the record. A display case is cheaper than returning the keys.", "cost": 550, "effects": {"community": 3, "credibility": 4, "morale": 2}, "after": "The memorial guilds received more visitors than the new recruitment boards."},
+      {"id": "start_over", "label": "Help returning players form new guilds", "description": "Use existing tools and let old groups decide whether to recreate themselves.", "cost": 0, "effects": {"hype": 5, "community": -7, "morale": 3}, "after": "The new guild used the old name and added ‘again’ to all of its ranks."}
+    ]
+  }
+]

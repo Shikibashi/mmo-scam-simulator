@@ -1,0 +1,8 @@
+.godot/
+.tooling/
+.agents/results/
+.agents/state/
+dist/*
+!dist/.gitkeep
+__pycache__/
+/store/achievements/*.translation

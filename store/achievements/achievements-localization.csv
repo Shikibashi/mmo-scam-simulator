@@ -1,0 +1,41 @@
+api_name,field,english
+first_month,name,End of Month
+first_month,description,Close your first month at the studio.
+first_promise,name,Terms to Follow
+first_promise,description,Announce your first public feature promise.
+first_delivery,name,As Described
+first_delivery,description,Finish development on a feature.
+first_refund,name,A Return to Form
+first_refund,description,Pay your first refund.
+first_hire,name,Add to Payroll
+first_hire,description,Hire a new employee.
+first_crisis,name,Approved Statement
+first_crisis,description,Resolve your first crisis.
+alpha_open,name,Doors Temporarily Open
+alpha_open,description,Open the game to early access.
+game_shipped,name,Available Now
+game_shipped,description,Release the finished game.
+paid_the_bills,name,Substantial Runway
+paid_the_bills,description,"Hold at least $500,000 in studio cash."
+trust_restored,name,On the Record
+trust_restored,description,Reach at least 85 credibility.
+clean_code,name,Nothing to Revert
+clean_code,description,Bring technical debt to zero after month six.
+big_audience,name,One More Overflow Server
+big_audience,description,"Reach 15,000 backers."
+promises_kept,name,Three Items Closed
+promises_kept,description,Fulfill three public feature promises.
+successful_release,name,Post-Launch Support
+successful_release,description,Finish a campaign with a sustainable release.
+perpetual_alpha,name,Founder's Edition Forever
+perpetual_alpha,description,Finish a campaign in perpetual alpha.
+acquisition,name,The Other Exit
+acquisition,description,Accept an eligible acquisition.
+bankruptcy,name,Final Expense Report
+bankruptcy,description,Reach the bankruptcy ending.
+community_revolt,name,Thread Locked by Popular Demand
+community_revolt,description,Reach the community revolt ending.
+regulatory_intervention,name,Please Retain This Correspondence
+regulatory_intervention,description,Reach the regulatory intervention ending.
+studio_turnaround,name,A Going Concern
+studio_turnaround,description,Rebuild the studio and finish with a sustainable release.

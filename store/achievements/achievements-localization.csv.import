@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://vm1g1olo16k7"
+
+[deps]
+
+files=["res://store/achievements/achievements-localization.field.translation", "res://store/achievements/achievements-localization.english.translation"]
+
+source_file="res://store/achievements/achievements-localization.csv"
+dest_files=["res://store/achievements/achievements-localization.field.translation", "res://store/achievements/achievements-localization.english.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
